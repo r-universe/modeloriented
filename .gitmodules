@@ -11,9 +11,6 @@
 [submodule "EIX"]
 	path = EIX
 	url = https://github.com/modeloriented/eix
-[submodule "arenar"]
-	path = arenar
-	url = https://github.com/modeloriented/arenar
 [submodule "auditor"]
 	path = auditor
 	url = https://github.com/modeloriented/auditor
